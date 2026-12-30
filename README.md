@@ -1,4 +1,4 @@
-https://www.kaggle.com/code/jaisushanth/heart-disease-prediction
+
 # Heart Disease Predictor
 
 Predicts whether a patient has heart disease from medical measurements.
